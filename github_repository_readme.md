@@ -1,5 +1,7 @@
 # MOS Gas Sensors \& AI in Agriculture — Bibliometric Review Datasets
 
+[![DOI](https://zenodo.org/badge/github/1492489669.svg)](https://doi.org/10.5281/zenodo.25087511)
+
 Publicly accessible datasets and PRISMA screening records supporting the bibliometric review:
 
 > \*\*"A Bibliometric Review of Artificial Intelligence for MOS Gas Sensors Applications in Agriculture"\*\* (2016–2026)
